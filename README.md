@@ -11,9 +11,6 @@ Edge–cloud open-vocabulary object detection for a Raspberry Pi 5 rover using Y
 
 > **Code status:** Source code is not included. This repository contains the design, pseudocode, and measured results. The pseudocode is illustrative, not the original implementation.
 
-## Contents
-[Overview](#overview) · [Highlights](#highlights) · [Architecture](#system-architecture) · [YOLO-World](#yolo-world-model) · [Algorithm](#algorithm) · [Procedure](#procedure) · [Results](#results) · [Limitations](#limitations) · [Future Scope](#future-scope) · [Team](#team)
-
 ## Overview
 
 The rover captures frames with a CSI camera and streams them over ROS 2. A cloud GPU (RunPod with AWS) runs YOLO-World-L and returns structured `trinetra.Detections` messages. Foxglove Studio overlays the detections on the live feed.
