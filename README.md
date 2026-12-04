@@ -1,6 +1,5 @@
-<div align="center">
-YOLO_WORLD_ROVER
-Edge–cloud open-vocabulary object detection for a Raspberry Pi 5 rover using YOLO-World-L, ROS 2 and Foxglove. a UAV–UGV surveillance swarm.
+## YOLO_WORLD_ROVER
+## Edge–cloud open-vocabulary object detection for a Raspberry Pi 5 rover using YOLO-World-L, ROS 2 and Foxglove. a UAV–UGV surveillance swarm.
 
 ![Model](https://img.shields.io/badge/Model-YOLO--World--L-blue)
 ![Edge](https://img.shields.io/badge/Edge-Raspberry%20Pi%205-C51A4A)
